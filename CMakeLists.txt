@@ -15,7 +15,7 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(hello_test tests/hello_test.cpp src/hello.cpp)
-add_executable(main main.cpp src/hello.cpp)
+add_executable(addOne_test tests/addOne_test.cpp src/addOne.cpp)
+add_executable(main main.cpp src/addOne.cpp)
 
-target_link_libraries(hello_test PRIVATE Catch2::Catch2WithMain)
+target_link_libraries(addOne_test PRIVATE Catch2::Catch2WithMain)
